@@ -187,3 +187,5 @@ Use these files to complete the implementation:
 # tutorial
 # NxtTrendz---NxtWave
 # NxtTrendz---NxtWave
+# NxtTrendz-With-Payment---NxtWave
+# NxtTrendz-With-Payment---NxtWave
